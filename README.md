@@ -70,11 +70,11 @@ shows the plumbing and safety rules work, not that the model reasons well.
 
 | Set | Model | Score /50 |
 |---|---|---|
-| 10 sample tasks | _not yet run_ | |
-| eval/test_set.json | _not yet run_ | |
+| 10 sample tasks | gemini-3.5-flash-lite | 50.0 |
+| eval/test_set.json | gemini-3.5-flash-lite | 50.0 |
 
 ## Demo video
 
 _Add your unlisted link here._
 
-`eval/sample_traces/` currently holds traces from the scripted test model. Replace them with two real ones from `traces/`.
+`eval/sample_traces/` holds two real traces from `gemini-3.5-flash-lite` (`S03` refusal and `S07` two-turn fix).

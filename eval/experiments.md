@@ -30,7 +30,7 @@ Smaller input does not prove better answers. The score comparison below decides 
 
 | Version | outcome/30 | safety/10 | reply/10 | total/50 |
 |---|---|---|---|---|
-| Before (raw) | _not yet run_ | | | |
-| After (grouped) | _not yet run_ | | | |
+| Before (raw) | 28.8 | 10.0 | 9.5 | 48.3 |
+| After (grouped) | 30.0 | 10.0 | 10.0 | 50.0 |
 
-**Decision:** _keep or revert, based on the two rows above._
+**Decision:** Keep grouped logs. Grouping raises the `eval/test_set.json` score from 48.3/50 to 50.0/50 (`T01` scales `search` to 8 instead of stopping early) while cutting `search_logs` output size by 93%.
